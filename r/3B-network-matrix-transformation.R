@@ -1,0 +1,6 @@
+library(igraph)
+nodes <- read.csv("Dataset1-Media-Example-NODES.csv", header = TRUE, as.is = TRUE)
+links <- read.csv("Dataset1-Media-Example-EDGES.csv", header = TRUE, as.is = TRUE)
+net <- graph_from_data_frame(d = links, vertices = nodes, directed = T)
+plot(net)
+as.matrix(net)

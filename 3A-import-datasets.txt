@@ -1,0 +1,5 @@
+getwd()
+nodes <- read.csv("Dataset1-Media-Example-NODES.csv", header = TRUE, as.is = TRUE)
+links <- read.csv("Dataset1-Media-Example-EDGES.csv", header = TRUE, as.is = TRUE)
+head(nodes)
+head(links)

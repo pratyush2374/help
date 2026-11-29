@@ -1,0 +1,15 @@
+library(igraph)
+library(network)
+library(sna)
+links2 <- read.csv("Dataset2-Media-User-Example-EDGES.csv", header = T)
+net <- as.network(links2, matrix.type = "edgelist")
+eq <- equiv.clust(net)
+par(mar = c(5, 4, 4, 2) + 0.1)
+plot(eq)
+
+g.se <- sedist(net)
+print(g.se)
+plot(cmdscale(as.dist(g.se)))
+
+b <- blockmodel(net, eq, k = 3)
+plot(b)

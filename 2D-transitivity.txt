@@ -1,0 +1,6 @@
+library(igraph)
+kite <- graph.famous("Krackhardt_Kite")
+atri <- adjacent.triangles(kite)
+plot(kite, vertex.label = atri)
+transitivity(kite, type = "local")
+adjacent.triangles(kite) / (degree(kite) * (degree(kite) - 1) / 2)

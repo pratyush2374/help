@@ -1,0 +1,6 @@
+library(igraph)
+dg <- graph.formula(1-+2, 1-+3, 2++3)
+plot(dg)
+reciprocity(dg)
+dyad.census(dg)
+2 * dyad.census(dg)$mut / ecount(dg)
